@@ -3,7 +3,7 @@
 Australian companies that provide work visas (and/or relocation) to their employees (mainly tech).
 The links below are for the career pages, not the main company website. Some companies listed below have mentioned visa sponsorship/relocation on StackOverflow jobs or communicated over email for **certain tech roles** and the **"right"** candidates. 
 
-The Australian Immigration Department needs to catch up with the UK Immigration Department. The UK has an [official public list](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) of thousands (last count ~30K) that can sponsor people. [Tier 2](https://www.gov.uk/tier-2-general) visa is the skilled job one. 
+The Australian Immigration Department needs to catch up with the UK Immigration Department. The UK has an [official public list](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) of thousands (last count ~30K) that can sponsor people. The [Skilled Worker visa](https://www.gov.uk/skilled-worker-visa) is the skilled job one.
 
 Update Jan-2025, a [long list of 584 pages PDF](https://www.righttoknow.org.au/request/13476/response/43779/attach/3/da%20250800358%20document%20released.pdf?cookie_passthrough=1) has been found on [Right To know](https://www.righttoknow.org.au/request/list_of_all_accredited_australia#incoming-40799), which lists 1000s of companies that have sponsored employees in a temporary work visa. This can be a great list to do a reverse job search. Still, some companies might have stopped applying for work visas over the past years due to the pandemic.
 
@@ -109,9 +109,11 @@ If you are looking for tech jobs to relocate to other parts of the world (especi
 
 ## Before applying for jobs
 
-Before applying for (tech) jobs in Australia, please learn about the [visa 482](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-skill-shortage-482) and the [conditions](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-skill-shortage-482/medium-term-stream) for lodging the visa. For example, 482 medium-term stream require at least 2 years of relevant work experience.
+Before applying for (tech) jobs in Australia, please learn about the [Skills in Demand (SID) visa (subclass 482)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482) (which replaced the Temporary Skill Shortage subclass 482 visa) and the [Core Skills stream conditions](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream) for lodging the visa. Applicants need at least 1 year of relevant work experience within the last 5 years, a nominated occupation on the Core Skills Occupation List (CSOL), and pay meeting the [salary requirements](https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements) (for FY2026–27 nominations lodged 1 July 2026 to 30 June 2027: Core Skills Income Threshold AUD 79,423, or AUD 146,576 for the [Specialist Skills stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream)).
 
 Please look at the [official list](https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list) of skilled occupations to verify that your occupation is in that list. For example, `digital marketing` is not on that list. An easy way to find tech-related occupations is to search for "ACS" on that page because all tech occupations would be accessed by the Australian Computer Society [(ACS)](https://www.acs.org.au/).
+
+- Additional reference: [Official Immigration Sources](https://github.com/runwhere-org/official-immigration-sources) (open directory of primary government immigration portals across 32 countries, CC-BY-4.0) and [Skills in Demand (subclass 482) summary (Chinese guide)](https://runwhere.org/au/policies/au-skills-in-demand/).
 
 ## PRs welcome
 
